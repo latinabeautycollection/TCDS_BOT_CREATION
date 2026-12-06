@@ -1,0 +1,265 @@
+{
+  "releases": [
+    {
+      "state": "DC",
+      "records": [
+        {
+          "natural_key": "DC:FR800:TY2027:2:SALES:COMMERCIAL_BINGO:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "combined_scope": "STATE_ONLY",
+            "component_code": "US:TAX:STATE:11:FR800:COMMERCIAL_BINGO",
+            "component_type": "STATE",
+            "dc_filing_rate_category": "COMMERCIAL_BINGO",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN",
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "legal_tax_kind": "SALES",
+            "rate": 0.075,
+            "rate_semantics": "COMBINED",
+            "source_date_blocks": [],
+            "source_timezone": "America/New_York"
+          }
+        },
+        {
+          "natural_key": "DC:FR800:TY2027:3:SALES:SOFT_DRINKS_OFF_PREMISES:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "combined_scope": "STATE_ONLY",
+            "component_code": "US:TAX:STATE:11:FR800:SOFT_DRINKS_OFF_PREMISES",
+            "component_type": "STATE",
+            "dc_filing_rate_category": "SOFT_DRINKS_OFF_PREMISES",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN",
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "legal_tax_kind": "SALES",
+            "rate": 0.08,
+            "rate_semantics": "COMBINED",
+            "source_date_blocks": [],
+            "source_timezone": "America/New_York"
+          }
+        },
+        {
+          "natural_key": "DC:FR800:TY2027:4:SALES:FOOD_IMMEDIATE_CONSUMPTION:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "combined_scope": "STATE_ONLY",
+            "component_code": "US:TAX:STATE:11:FR800:FOOD_IMMEDIATE_CONSUMPTION",
+            "component_type": "STATE",
+            "dc_filing_rate_category": "FOOD_IMMEDIATE_CONSUMPTION",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN",
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "legal_tax_kind": "SALES",
+            "rate": 0.1,
+            "rate_semantics": "COMBINED",
+            "source_date_blocks": [],
+            "source_timezone": "America/New_York"
+          }
+        },
+        {
+          "natural_key": "DC:FR800:TY2027:5:SALES:PREPAID_CALLING_CARDS:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "combined_scope": "STATE_ONLY",
+            "component_code": "US:TAX:STATE:11:FR800:PREPAID_CALLING_CARDS",
+            "component_type": "STATE",
+            "dc_filing_rate_category": "PREPAID_CALLING_CARDS",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN",
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "legal_tax_kind": "SALES",
+            "rate": 0.1,
+            "rate_semantics": "COMBINED",
+            "source_date_blocks": [],
+            "source_timezone": "America/New_York"
+          }
+        },
+        {
+          "natural_key": "DC:FR800:TY2027:6:SALES:ALCOHOL_OFF_PREMISES:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "combined_scope": "STATE_ONLY",
+            "component_code": "US:TAX:STATE:11:FR800:ALCOHOL_OFF_PREMISES",
+            "component_type": "STATE",
+            "dc_filing_rate_category": "ALCOHOL_OFF_PREMISES",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN",
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "legal_tax_kind": "SALES",
+            "rate": 0.1025,
+            "rate_semantics": "COMBINED",
+            "source_date_blocks": [],
+            "source_timezone": "America/New_York"
+          }
+        },
+        {
+          "natural_key": "DC:FR800:TY2027:7:SALES:RENTAL_VEHICLES:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "combined_scope": "STATE_ONLY",
+            "component_code": "US:TAX:STATE:11:FR800:RENTAL_VEHICLES",
+            "component_type": "STATE",
+            "dc_filing_rate_category": "RENTAL_VEHICLES",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN",
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "legal_tax_kind": "SALES",
+            "rate": 0.12,
+            "rate_semantics": "COMBINED",
+            "source_date_blocks": [],
+            "source_timezone": "America/New_York"
+          }
+        },
+        {
+          "natural_key": "DC:FR800:TY2027:8:SALES:TRANSIENT_LODGING:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "combined_scope": "STATE_ONLY",
+            "component_code": "US:TAX:STATE:11:FR800:TRANSIENT_LODGING",
+            "component_type": "STATE",
+            "dc_filing_rate_category": "TRANSIENT_LODGING",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN",
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "legal_tax_kind": "SALES",
+            "rate": 0.1595,
+            "rate_semantics": "COMBINED",
+            "source_date_blocks": [],
+            "source_timezone": "America/New_York"
+          }
+        },
+        {
+          "natural_key": "DC:FR800:TY2027:9:SALES:PARKING:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "combined_scope": "STATE_ONLY",
+            "component_code": "US:TAX:STATE:11:FR800:PARKING",
+            "component_type": "STATE",
+            "dc_filing_rate_category": "PARKING",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN",
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "legal_tax_kind": "SALES",
+            "rate": 0.18,
+            "rate_semantics": "COMBINED",
+            "source_date_blocks": [],
+            "source_timezone": "America/New_York"
+          }
+        },
+        {
+          "natural_key": "DC:FR800:TY2027:12:USE:COMMERCIAL_BINGO:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "combined_scope": "STATE_ONLY",
+            "component_code": "US:TAX:STATE:11:FR800:COMMERCIAL_BINGO",
+            "component_type": "STATE",
+            "dc_filing_rate_category": "COMMERCIAL_BINGO",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN",
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "legal_tax_kind": "USE",
+            "rate": 0.075,
+            "rate_semantics": "COMBINED",
+            "source_date_blocks": [],
+            "source_timezone": "America/New_York"
+          }
+        },
+        {
+          "natural_key": "DC:FR800:TY2027:13:USE:SOFT_DRINKS_OFF_PREMISES:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "combined_scope": "STATE_ONLY",
+            "component_code": "US:TAX:STATE:11:FR800:SOFT_DRINKS_OFF_PREMISES",
+            "component_type": "STATE",
+            "dc_filing_rate_category": "SOFT_DRINKS_OFF_PREMISES",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN",
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "legal_tax_kind": "USE",
+            "rate": 0.08,
+            "rate_semantics": "COMBINED",
+            "source_date_blocks": [],
+            "source_timezone": "America/New_York"
+          }
+        },
+        {
+          "natural_key": "DC:FR800:TY2027:14:USE:FOOD_IMMEDIATE_CONSUMPTION:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "combined_scope": "STATE_ONLY",
+            "component_code": "US:TAX:STATE:11:FR800:FOOD_IMMEDIATE_CONSUMPTION",
+            "component_type": "STATE",
+            "dc_filing_rate_category": "FOOD_IMMEDIATE_CONSUMPTION",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN",
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "legal_tax_kind": "USE",
+            "rate": 0.1,
+            "rate_semantics": "COMBINED",
+            "source_date_blocks": [],
+            "source_timezone": "America/New_York"
+          }
+        },
+        {
+          "natural_key": "DC:FR800:TY2027:15:USE:PREPAID_CALLING_CARDS:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "combined_scope": "STATE_ONLY",
+            "component_code": "US:TAX:STATE:11:FR800:PREPAID_CALLING_CARDS",
+            "component_type": "STATE",
+            "dc_filing_rate_category": "PREPAID_CALLING_CARDS",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN",
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "legal_tax_kind": "USE",
+            "rate": 0.1,
+            "rate_semantics": "COMBINED",
+            "source_date_blocks": [],
+            "source_timezone": "America/New_York"
+          }
+        },
+        {
+          "natural_key": "DC:FR800:TY2027:16:USE:ALCOHOL_OFF_PREMISES:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "combined_scope": "STATE_ONLY",
+            "component_code": "US:TAX:STATE:11:FR800:ALCOHOL_OFF_PREMISES",
+            "component_type": "STATE",
+            "dc_filing_rate_category": "ALCOHOL_OFF_PREMISES",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN",
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "legal_tax_kind": "USE",
+            "rate": 0.1025,
+            "rate_semantics": "COMBINED",
+            "source_date_blocks": [],
+            "source_timezone": "America/New_York"
+          }
+        },
+        {
+          "natural_key": "DC:FR800:TY2027:17:USE:RENTAL_VEHICLES:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "combined_scope": "STATE_ONLY",
+            "component_code": "US:TAX:STATE:11:FR800:RENTAL_VEHICLES",
+            "component_type": "STATE",
+            "dc_filing_rate_category": "RENTAL_VEHICLES",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN",
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "legal_tax_kind": "USE",
+            "rate": 0.12,
+            "rate_semantics": "COMBINED",
+            "source_date_blocks": [],
+            "source_timezone": "America/New_York"
+          }
+        },
+        {
+          "natural_key": "DC:FR800:TY2027:18:USE:TRANSIENT_LODGING:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "combined_scope": "STATE_ONLY",
+            "component_code": "US:TAX:STATE:11:FR800:TRANSIENT_LODGING",
+            "component_type": "STATE",
+            "dc_filing_rate_category": "TRANSIENT_LODGING",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN",
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "legal_tax_kind": "USE",
+            "rate": 0.1595,
+            "rate_semantics": "COMBINED",
+            "source_date_blocks": [],
+            "source_timezone": "America/New_York"
+          }
+        },
+        {
+          "natural_key": "DC:FR800:TY2027:19:USE:PARKING:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "combined_scope": "STATE_ONLY",
+            "component_code": "US:TAX:STATE:11:FR800:PARKING",
+            "component_type": "STATE",
+            "dc_filing_rate_category": "PARKING",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN",
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "legal_tax_kind": "USE",
+            "rate": 0.18,
+            "rate_semantics": "COMBINED",
+            "source_date_blocks": [],
+            "source_timezone": "America/New_York"
+          }
+        }
+      ]
+    }
+  ]
+}

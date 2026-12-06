@@ -1,0 +1,33 @@
+{
+  "releases": [
+    {
+      "state": "DC",
+      "records": [
+        {
+          "natural_key": "STATE_BASE:DC:SALES:2b29461acb3a670f4f8de332fa471276e93d6fe10c7a9b095c72cec40c95c357:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "component_type": "STATE",
+            "component_code": "US:TAX:STATE:11:BASE",
+            "legal_tax_kind": "SALES",
+            "rate": 0.06,
+            "rate_semantics": "COMPONENT",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN"
+          }
+        },
+        {
+          "natural_key": "STATE_BASE:DC:USE:2b29461acb3a670f4f8de332fa471276e93d6fe10c7a9b095c72cec40c95c357:2026-11-30T00:00:00Z:2027-01-01T00:00:00Z",
+          "payload": {
+            "jurisdiction_code": "US:TAX:STATE:11",
+            "component_type": "STATE",
+            "component_code": "US:TAX:STATE:11:BASE",
+            "legal_tax_kind": "USE",
+            "rate": 0.06,
+            "rate_semantics": "COMPONENT",
+            "interval_basis": "GOVERNED_INSTANT_HALF_OPEN"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "publisherUrl": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/documents/2027%20BulkFile%20FR800MQA%20instructions%20v1.0.pdf",
+  "publisherPdfSha256": "8916fe37084dbfb6b1757716c9e65adf37d935df4e1c48c5073bfef2c41aeeef",
+  "categories": [
+    {
+      "publisherFormLine": 1,
+      "legalTaxKind": "SALES",
+      "taxCategory": "GENERAL",
+      "rateFraction": "0.0600"
+    },
+    {
+      "publisherFormLine": 2,
+      "legalTaxKind": "SALES",
+      "taxCategory": "COMMERCIAL_BINGO",
+      "rateFraction": "0.0750"
+    },
+    {
+      "publisherFormLine": 3,
+      "legalTaxKind": "SALES",
+      "taxCategory": "SOFT_DRINKS_OFF_PREMISES",
+      "rateFraction": "0.0800"
+    },
+    {
+      "publisherFormLine": 4,
+      "legalTaxKind": "SALES",
+      "taxCategory": "FOOD_IMMEDIATE_CONSUMPTION",
+      "rateFraction": "0.1000"
+    },
+    {
+      "publisherFormLine": 5,
+      "legalTaxKind": "SALES",
+      "taxCategory": "PREPAID_CALLING_CARDS",
+      "rateFraction": "0.1000"
+    },
+    {
+      "publisherFormLine": 6,
+      "legalTaxKind": "SALES",
+      "taxCategory": "ALCOHOL_OFF_PREMISES",
+      "rateFraction": "0.1025"
+    },
+    {
+      "publisherFormLine": 7,
+      "legalTaxKind": "SALES",
+      "taxCategory": "RENTAL_VEHICLES",
+      "rateFraction": "0.1200"
+    },
+    {
+      "publisherFormLine": 8,
+      "legalTaxKind": "SALES",
+      "taxCategory": "TRANSIENT_LODGING",
+      "rateFraction": "0.1595"
+    },
+    {
+      "publisherFormLine": 9,
+      "legalTaxKind": "SALES",
+      "taxCategory": "PARKING",
+      "rateFraction": "0.1800"
+    },
+    {
+      "publisherFormLine": 11,
+      "legalTaxKind": "USE",
+      "taxCategory": "GENERAL",
+      "rateFraction": "0.0600"
+    },
+    {
+      "publisherFormLine": 12,
+      "legalTaxKind": "USE",
+      "taxCategory": "COMMERCIAL_BINGO",
+      "rateFraction": "0.0750"
+    },
+    {
+      "publisherFormLine": 13,
+      "legalTaxKind": "USE",
+      "taxCategory": "SOFT_DRINKS_OFF_PREMISES",
+      "rateFraction": "0.0800"
+    },
+    {
+      "publisherFormLine": 14,
+      "legalTaxKind": "USE",
+      "taxCategory": "FOOD_IMMEDIATE_CONSUMPTION",
+      "rateFraction": "0.1000"
+    },
+    {
+      "publisherFormLine": 15,
+      "legalTaxKind": "USE",
+      "taxCategory": "PREPAID_CALLING_CARDS",
+      "rateFraction": "0.1000"
+    },
+    {
+      "publisherFormLine": 16,
+      "legalTaxKind": "USE",
+      "taxCategory": "ALCOHOL_OFF_PREMISES",
+      "rateFraction": "0.1025"
+    },
+    {
+      "publisherFormLine": 17,
+      "legalTaxKind": "USE",
+      "taxCategory": "RENTAL_VEHICLES",
+      "rateFraction": "0.1200"
+    },
+    {
+      "publisherFormLine": 18,
+      "legalTaxKind": "USE",
+      "taxCategory": "TRANSIENT_LODGING",
+      "rateFraction": "0.1595"
+    },
+    {
+      "publisherFormLine": 19,
+      "legalTaxKind": "USE",
+      "taxCategory": "PARKING",
+      "rateFraction": "0.1800"
+    }
+  ]
+}
