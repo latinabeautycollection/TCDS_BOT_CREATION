@@ -1,0 +1,16 @@
+{
+ "version":"1",
+ "producers":[
+  {
+   "sensor_id":"envoy-linode-gateway",
+   "key_id":"operator-provisioned-envoy-key-v1",
+   "producer_kind":"ENVOY",
+   "capture_point":"ENVOY_LISTENER",
+   "uid":1000,
+   "key_file":"/etc/tcds/envy-e4/keys/envoy-linode-gateway.key",
+   "valid_from":"2026-10-01T00:00:00Z",
+   "valid_until":"2027-10-01T00:00:00Z",
+   "revoked":false
+  }
+ ]
+}

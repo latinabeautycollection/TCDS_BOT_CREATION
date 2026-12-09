@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "sensor_id",
+    "producer_event_id",
+    "canonical_sha256",
+    "hints",
+    "correlation_status"
+  ],
+  "properties": {
+    "version": {
+      "const": "1"
+    },
+    "sensor_id": {
+      "type": "string"
+    },
+    "producer_event_id": {
+      "type": "string"
+    },
+    "canonical_sha256": {
+      "type": "string"
+    },
+    "hints": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "request_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "flow_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "event_time_utc": {
+          "type": "string"
+        }
+      }
+    },
+    "correlation_status": {
+      "const": "UNATTRIBUTED"
+    },
+    "session_id": {
+      "type": "null"
+    },
+    "run_id": {
+      "type": "null"
+    }
+  }
+}

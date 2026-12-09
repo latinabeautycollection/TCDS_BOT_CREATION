@@ -1,0 +1,6 @@
+{
+  "source_ownership_scan": "PASS",
+  "matched_prohibited_operations": [],
+  "limitation": "Static scan does not replace integration tests",
+  "no_sql_migrations_in_e4": true
+}

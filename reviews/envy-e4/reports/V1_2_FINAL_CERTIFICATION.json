@@ -1,0 +1,99 @@
+{
+  "release": "TCDS ENVY-E4 v1.2.0",
+  "status": "UNSIGNED_STAGING_CANDIDATE_PRODUCTION_NO_GO",
+  "tests": {
+    "count": 42,
+    "passed": 42,
+    "environment": "isolated authoring container",
+    "command": "PYTHONPATH=. python -m unittest discover -s tests -p test_*.py -v"
+  },
+  "performance": {
+    "scope": "LOCAL_HMAC_VALIDATE_AND_FSYNC_SPOOL_ONLY",
+    "environment": "AUTHORING_CONTAINER",
+    "events": 1000,
+    "elapsed_seconds": 4.116,
+    "events_per_second": 243.0,
+    "p50_ms": 3.342,
+    "p95_ms": 8.648,
+    "p99_ms": 13.4346,
+    "max_rss_kib": 96016,
+    "spool_file_count": 2000,
+    "spool_bytes": 1561243,
+    "postgresql_wal_bytes": "NOT_MEASURED",
+    "envoy_gateway_latency": "NOT_MEASURED"
+  },
+  "repo": {
+    "commit": "ef985e28f41a56b5b5d25252aacdb1ab456888b0",
+    "tree": "66ef202c6989ba92678e2282648af71f77da8a35",
+    "deployed_equivalence": "UNVERIFIED"
+  },
+  "gates": {
+    "G01": {
+      "status": "BLOCKED",
+      "evidence": "Requires independent production acceptance"
+    },
+    "G02": {
+      "status": "BLOCKED",
+      "evidence": "Requires independent production acceptance"
+    },
+    "G03": {
+      "status": "PASS_LOCAL_ONLY",
+      "evidence": "Source boundary static inspection; no prohibited SQL or routing changes"
+    },
+    "G04": {
+      "status": "BLOCKED",
+      "evidence": "Requires independent production acceptance"
+    },
+    "G05": {
+      "status": "PASS_LOCAL_ONLY",
+      "evidence": "Local canonical hash and provenance tests"
+    },
+    "G06": {
+      "status": "PASS_LOCAL_ONLY",
+      "evidence": "Local hostile-input tests"
+    },
+    "G07": {
+      "status": "PARTIAL",
+      "evidence": "Local tests completed; real crash/performance/DB testing pending"
+    },
+    "G08": {
+      "status": "BLOCKED",
+      "evidence": "Requires independent production acceptance"
+    },
+    "G09": {
+      "status": "PARTIAL",
+      "evidence": "Local tests completed; real crash/performance/DB testing pending"
+    },
+    "G10": {
+      "status": "PASS_LOCAL_ONLY",
+      "evidence": "No PQP-owned correlation writes; source-level compatibility"
+    },
+    "G11": {
+      "status": "PASS_LOCAL_ONLY",
+      "evidence": "No invented TLS/JA3/JA4 measurements"
+    },
+    "G12": {
+      "status": "PARTIAL",
+      "evidence": "Local tests completed; real crash/performance/DB testing pending"
+    },
+    "G13": {
+      "status": "BLOCKED",
+      "evidence": "Requires independent production acceptance"
+    },
+    "G14": {
+      "status": "BLOCKED",
+      "evidence": "Requires independent production acceptance"
+    },
+    "G15": {
+      "status": "BLOCKED",
+      "evidence": "Requires independent production acceptance"
+    }
+  },
+  "outstanding": [
+    "real PostgreSQL",
+    "spool throughput scaling",
+    "approved E2 emitter",
+    "independent signing",
+    "Linode live regression and DBA acceptance"
+  ]
+}

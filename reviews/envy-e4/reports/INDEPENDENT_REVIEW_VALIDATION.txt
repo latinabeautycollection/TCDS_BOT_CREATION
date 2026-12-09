@@ -1,0 +1,21 @@
+TCDS ENVY E4 v1.2.0 - INDEPENDENT REVIEW CORRECTED CANDIDATE
+
+Candidate status: UNSIGNED REVIEW CANDIDATE; NOT APPROVED FOR STAGING OR DEPLOYMENT.
+
+Validation performed in an isolated local extraction:
+- E4 unit suite: 56/56 PASS.
+- Exact corrected E3 archive compatibility test: PASS.
+- Direct PostgreSQL helper rejects caller-supplied raw events: PASS.
+- Direct PostgreSQL helper revalidates producer envelope: PASS.
+- Direct PostgreSQL helper performs least-privilege preflight before transaction: PASS.
+- Release manifest inventory and SHA-256/size verification: 64/64 PASS.
+
+Not performed or not independently evidenced here:
+- PostgreSQL server runtime integration for this corrected candidate.
+- Migration execution on a disposable PostgreSQL instance.
+- Production-host testing, signing, staging, activation, or deployment.
+- Combined E1-E4 certification.
+
+The E4 enterprise boundary suite against the proposed successor baseline: 4/4 PASS in a disposable copy.
+
+The prior corrected freeze candidate and historical baseline are preserved unchanged. This is a new candidate with a separate proposed baseline transition.

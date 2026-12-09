@@ -1,0 +1,24 @@
+{
+  "slice": "E4",
+  "release_status": "BUILD_CANDIDATE_NO_GO",
+  "authority": "Authenticated ingestion, bounded spool, PQP handoff",
+  "consumer": "E5",
+  "required_handoff": "DB persistence and replay receipts, verified session linkage, PQP regression, measured loss counters",
+  "non_goals": [
+    "no direct PQP score writes",
+    "no ARB BUY authority",
+    "no CAX checkout authority",
+    "no browser/proxy identity mutation",
+    "no implicit NGINX port takeover",
+    "no inline Suricata IPS"
+  ],
+  "required_production_evidence": [
+    "current deployed SHA",
+    "verified service identity",
+    "live integration tests",
+    "host resource measurements",
+    "independent reviewer",
+    "approved rollback rehearsal"
+  ],
+  "fail_closed": true
+}

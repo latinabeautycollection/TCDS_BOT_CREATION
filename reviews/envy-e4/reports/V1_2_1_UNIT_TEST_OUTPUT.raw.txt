@@ -1,0 +1,62 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_bad_nonce (test_core.E4.test_bad_nonce) ... ok
+test_conflicting_event_id (test_core.E4.test_conflicting_event_id) ... ok
+test_duplicate_json (test_core.E4.test_duplicate_json) ... ok
+test_fake_signature (test_core.E4.test_fake_signature) ... ok
+test_forced_measurement (test_core.E4.test_forced_measurement) ... ok
+test_hash_tamper (test_core.E4.test_hash_tamper) ... ok
+test_ja3_forgery (test_core.E4.test_ja3_forgery) ... ok
+test_nested_secret (test_core.E4.test_nested_secret) ... ok
+test_oversized_json (test_core.E4.test_oversized_json) ... ok
+test_pg_adapter_has_no_scores_writes (test_core.E4.test_pg_adapter_has_no_scores_writes) ... ok
+test_postcommit_acknowledge (test_core.E4.test_postcommit_acknowledge) ... ok
+test_producer_registry_validation (test_core.E4.test_producer_registry_validation) ... ok
+test_quarantine (test_core.E4.test_quarantine) ... ok
+test_recovery_pending (test_core.E4.test_recovery_pending) ... ok
+test_reused_nonce_is_rejected (test_core.E4.test_reused_nonce_is_rejected) ... ok
+test_revoked_key (test_core.E4.test_revoked_key) ... ok
+test_same_event_new_nonce_idempotent (test_core.E4.test_same_event_new_nonce_idempotent) ... ok
+test_spool_quota (test_core.E4.test_spool_quota) ... ok
+test_unsupported_event_version (test_core.E4.test_unsupported_event_version) ... ok
+test_valid (test_core.E4.test_valid) ... ok
+test_wrong_capture_point (test_core.E4.test_wrong_capture_point) ... ok
+test_wrong_sensor (test_core.E4.test_wrong_sensor) ... ok
+test_wrong_uid (test_core.E4.test_wrong_uid) ... ok
+test_real_e3_normalized_envelope (test_e3_compatibility.RealE3Compat.test_real_e3_normalized_envelope) ... ok
+test_absent_session_preserved (test_handoff.Handoff.test_absent_session_preserved) ... ok
+test_client_request_id_only_hint (test_handoff.Handoff.test_client_request_id_only_hint) ... ok
+test_unix_socket_kernel_credentials (test_ipc.IPC.test_unix_socket_kernel_credentials) ... ok
+test_no_correlated_identity_hallucination (test_more_adversarial.More.test_no_correlated_identity_hallucination) ... ok
+test_signature_binding_to_event (test_more_adversarial.More.test_signature_binding_to_event) ... ok
+test_stale (test_more_adversarial.More.test_stale) ... ok
+test_banned_unknown_key (test_policy.Policy.test_banned_unknown_key) ... ok
+test_known_policy_example (test_policy.Policy.test_known_policy_example) ... ok
+test_actual_v12_manifest_is_accepted (test_stage.Stage.test_actual_v12_manifest_is_accepted) ... ok
+test_full_v12_candidate_stages_only_signed_payload (test_stage.Stage.test_full_v12_candidate_stages_only_signed_payload) ... ok
+test_rejects_unsafe_manifest_paths_and_duplicate_paths (test_stage.Stage.test_rejects_unsafe_manifest_paths_and_duplicate_paths) ... ok
+test_rejects_unsigned_current_candidate (test_stage.Stage.test_rejects_unsigned_current_candidate) ... ok
+test_trusted_signed_inactive_stage_and_safe_rollback (test_stage.Stage.test_trusted_signed_inactive_stage_and_safe_rollback) ... ok
+test_concurrent_conflict (test_v11_hardening.Hardening.test_concurrent_conflict) ... ok
+test_concurrent_idempotency_32_workers (test_v11_hardening.Hardening.test_concurrent_idempotency_32_workers) ... ok
+test_nonce_process_collision (test_v11_hardening.Hardening.test_nonce_process_collision) ... ok
+test_pg_insert_sql_shape (test_v11_hardening.Hardening.test_pg_insert_sql_shape) ... ok
+test_nonce_not_consumed_when_event_quota_rejected (test_v12_freeze.Freeze.test_nonce_not_consumed_when_event_quota_rejected) ... ok
+test_numeric_db_validation (test_v12_freeze.Freeze.test_numeric_db_validation) ... ok
+test_process_nonce_race (test_v12_freeze.Freeze.test_process_nonce_race) ... /usr/lib/python3.13/multiprocessing/popen_fork.py:67: DeprecationWarning: This process (pid=2443) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+ok
+test_process_race_16 (test_v12_freeze.Freeze.test_process_race_16) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.651s
+
+OK

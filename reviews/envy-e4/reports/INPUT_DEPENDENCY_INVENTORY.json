@@ -1,0 +1,116 @@
+{
+  "E1": {
+    "sha256": "b882c28e511b7b33df84ed356e5f9dabcec327ea625a64c9f1bdfa1eb4e0a13c",
+    "file_count": 20,
+    "manifest_candidates": [
+      "ENVY_E1/release/FINAL-MANIFEST.json",
+      "ENVY_E1/release/MANIFEST-VNEXT.json",
+      "ENVY_E1/release/create-manifest.py",
+      "ENVY_E1/release/manifest.json",
+      "ENVY_E1/release/verify-manifest.py"
+    ],
+    "sql_files": []
+  },
+  "E2": {
+    "sha256": "b638a20b5d59c5d668f244210c3510e1d2811f0a6f886612f560f7bc7ca6d635",
+    "file_count": 14,
+    "manifest_candidates": [
+      "TCDS_ENVY_E2/release/manifest.json"
+    ],
+    "sql_files": [],
+    "policy": {
+      "schemaVersion": "1.3",
+      "listener": {
+        "address": "127.0.0.1",
+        "port": 18090
+      },
+      "admin": {
+        "address": "127.0.0.1",
+        "port": 19901
+      },
+      "upstream": {
+        "address": "127.0.0.1",
+        "port": 8088
+      },
+      "route": "/health",
+      "timeouts": {
+        "connectSeconds": 3,
+        "requestSeconds": 15,
+        "idleSeconds": 30
+      },
+      "upstreamHealth": true,
+      "expectedRepoTreeSha": "ef985e28f41a56b5b5d25252aacdb1ab456888b0",
+      "expectedE1Release": "1.4.0",
+      "expectedEIFSchema": "infrastructure/eif/schemas/pqp/envoy-edge-event.schema.json",
+      "expectedEIFSha256": "4d704a9574b19fd572e9f76e4056af56addbf54a5244c20fb2d1494b049777b5",
+      "expectedE1ReceiptPath": "/opt/tcds/e1-install-receipt.json",
+      "expectedE1BinaryPath": "/opt/tcds/envy-e1/usr/bin/envoy",
+      "adminAuditLogPath": "/var/log/tcds/envy-e2/admin-access.log",
+      "pqpHealthPath": "/health",
+      "approvedHosts": [
+        "pqp.internal.tcds"
+      ],
+      "approvedPaths": [
+        "/health"
+      ],
+      "trustedHopApproved": false,
+      "expectedE1ReceiptSignaturePath": "/opt/tcds/e1-install-receipt.json.sig",
+      "trustedReleasePublicKey": "/etc/tcds/trust/envy-release-public.pem",
+      "deploymentAttestationPath": "/etc/tcds/approved-deployment.json",
+      "deploymentAttestationSignaturePath": "/etc/tcds/approved-deployment.json.sig",
+      "outputRoot": "/var/lib/tcds/envy-e2/staged",
+      "upstreamExpectedService": "pqp-api",
+      "maxOutputBytes": 262144,
+      "expectedEIFGitBlobSha": "c3accaf127d40614560145ddf080a543090bad20",
+      "expectedEIFValidationContractGitBlobSha": "2f1d58fb6f5bd8dc9c7c5b24a8707e792d72e251",
+      "expectedRepoCommitSha": "",
+      "attestationMaxAgeSeconds": 3600,
+      "auditLogPolicy": {
+        "rotation": "logrotate",
+        "retentionDays": 14,
+        "maxSizeMiB": 32
+      }
+    }
+  },
+  "E3": {
+    "sha256": "83523afae3f61a3da18217e317371663962eeab92d7b03152036fce7daa0a432",
+    "file_count": 23,
+    "manifest_candidates": [
+      "TCDS_ENVY_E3/release/manifest.json"
+    ],
+    "sql_files": [],
+    "policy": {
+      "schemaVersion": "1.3",
+      "slice": "ENVY-E3",
+      "mode": "OFFLINE_OBSERVATION_ONLY",
+      "maxInputBytes": 33554432,
+      "maxEventBytes": 65536,
+      "allowedSensorIds": [
+        "envoy-linode-gateway"
+      ],
+      "databaseWrites": false,
+      "routingChanges": false,
+      "captureScope": "ENVOY_HANDLED_TRAFFIC_ONLY",
+      "eifCompatibility": "ADAPTER_IN_E4_AFTER_VERIFIED_PQP_CORRELATION",
+      "maxOutputBytes": 67108864,
+      "maxStaleSeconds": 2592000,
+      "emptyBatchPolicy": "NO_OBSERVATIONS",
+      "requireE2ConfigBinding": true
+    }
+  },
+  "ENVY1A": {
+    "sha256": "45ae686b03ef76786035e11f7c4b2d76c3d0eb8b90aba75ee813432204c5f58d",
+    "file_count": 16,
+    "manifest_candidates": [
+      "ENVY_1A/release/FINAL-MANIFEST.json",
+      "ENVY_1A/release/MANIFEST-VNEXT.json",
+      "ENVY_1A/release/manifest.json"
+    ],
+    "sql_files": [
+      "ENVY_1A/migrations/001_additive.sql",
+      "ENVY_1A/migrations/002_forward_hardening.sql",
+      "ENVY_1A/migrations/003_release_governance.sql",
+      "ENVY_1A/queries/review_queries.sql"
+    ]
+  }
+}

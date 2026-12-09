@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "producers"
+  ],
+  "properties": {
+    "version": {
+      "const": "1"
+    },
+    "producers": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "sensor_id",
+          "key_id",
+          "producer_kind",
+          "capture_point",
+          "uid",
+          "key_file",
+          "valid_from",
+          "valid_until",
+          "revoked"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "sensor_id": {
+            "type": "string"
+          },
+          "key_id": {
+            "type": "string"
+          },
+          "producer_kind": {
+            "enum": [
+              "ENVOY",
+              "PROXY"
+            ]
+          },
+          "capture_point": {
+            "enum": [
+              "ENVOY_LISTENER",
+              "BRIGHT_DATA_INTEGRATION"
+            ]
+          },
+          "uid": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "key_file": {
+            "type": "string"
+          },
+          "valid_from": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "valid_until": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "revoked": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

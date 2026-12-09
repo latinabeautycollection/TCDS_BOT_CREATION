@@ -1,0 +1,55 @@
+{
+  "release": "TCDS ENVY-E4 v1.2.0 local hardening candidate",
+  "status": "UNSIGNED_OFFLINE_REVIEW_CANDIDATE_PRODUCTION_NO_GO",
+  "unit_tests": {
+    "count": 45,
+    "passed": 45,
+    "failed": 0,
+    "environment": "isolated authoring container"
+  },
+  "compile": {
+    "status": "PASS"
+  },
+  "manifest_validation": {
+    "status": "PASS",
+    "manifest": "release/MANIFEST_V1_2.json"
+  },
+  "full_candidate_stage_test": {
+    "status": "PASS",
+    "scope": "inactive code-only stage and rollback using ephemeral test-only Ed25519 key"
+  },
+  "benchmark": {
+    "scope": "LOCAL_HMAC_VALIDATE_AND_FSYNC_SPOOL_ONLY",
+    "events": 1000,
+    "events_per_second": 143.9,
+    "p50_ms": 6.7229,
+    "p95_ms": 10.8899,
+    "p99_ms": 18.7284,
+    "max_rss_kib": 144232,
+    "postgresql_wal_bytes": "NOT_MEASURED",
+    "envoy_gateway_latency": "NOT_MEASURED"
+  },
+  "enterprise_baseline_verifier": {
+    "status": "FAIL_BASELINE_DRIFT",
+    "files": [
+      "README.md",
+      "envy_e4/stage.py",
+      "release/MANIFEST_V1_2.json",
+      "tests/test_stage.py"
+    ],
+    "baseline_hashes_modified": false
+  },
+  "enterprise_boundary": {
+    "status": "3_PASS_1_FAIL_BASELINE_DRIFT"
+  },
+  "not_executed": [
+    "real PostgreSQL",
+    "live E2 emitter integration",
+    "PQP correlator integration",
+    "Linode staging",
+    "host power-loss/disk-full/inode tests",
+    "100k/1M event load",
+    "production deployment"
+  ],
+  "production_go": "NO_GO"
+}

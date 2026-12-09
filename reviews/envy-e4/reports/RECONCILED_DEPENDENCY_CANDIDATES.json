@@ -1,0 +1,22 @@
+{
+  "status": "ENGINEERING_REFERENCE_NOT_SIGNED_DEPENDENCY_AUTHORITY",
+  "source": "previous independent artifact review",
+  "E1": {
+    "archive_sha256": "9fdb8846420c2144fc88f772f59b804c4db794b9253c235922a54a28de27d46e",
+    "authority": "PROPOSED_UNAPPROVED"
+  },
+  "E2": {
+    "archive_sha256": "d5f20ee417cea3aa743ef0b63809a80b05657af23df98a0bbef90998f6741826",
+    "authority": "PROPOSED_UNAPPROVED"
+  },
+  "E3": {
+    "archive_sha256": "873d8a72aca994cdb40ad4733becfc3a1a74283b4d768d2b028470de2df064de",
+    "authority": "UNSIGNED_CANDIDATE"
+  },
+  "EIF": {
+    "forwarded_header_contract_sha256": "38e4a96e153c7ec7c16a823fff9fa970a285dc0a86ceced5dbd6472e60e10eea",
+    "git_blob_sha1": "2f1d58fb6f5bd8dc9c7c5b24a8707e792d72e251",
+    "signer_authority": "INDEPENDENT_APPROVAL_PENDING"
+  },
+  "notes": "Historical reports/INPUT_DEPENDENCY_INVENTORY.json is preserved as historical evidence, not executable release pins. Never use this file as release signer authority."
+}

@@ -1,0 +1,67 @@
+{
+  "document_id": "TCDS-ENVY-E4-CERT-001",
+  "version": "1.0.0",
+  "date_utc": "2026-10-13",
+  "release": "STAGING_CANDIDATE_NOT_PRODUCTION_CERTIFIED",
+  "production_go": "NO_GO",
+  "repo_snapshot": {
+    "name": "latinabeautycollection/TCDS_BOT_CREATION",
+    "commit": "ef985e28f41a56b5b5d25252aacdb1ab456888b0",
+    "tree": "66ef202c6989ba92678e2282648af71f77da8a35",
+    "deployed_state": "NOT_VERIFIED"
+  },
+  "tests": {
+    "command": "PYTHONPATH=. python -S -m unittest discover -s tests -p 'test_*.py' -v",
+    "count": 34,
+    "passed": 34,
+    "failed": 0,
+    "environment": "isolated authoring Linux container",
+    "real_e3_source_fixture": true,
+    "PG_tests_executed": false,
+    "live_Envoy_tests_executed": false,
+    "source": "reports/test-results.txt"
+  },
+  "performance": {
+    "scope": "LOCAL_HMAC_VALIDATE_AND_FSYNC_SPOOL_ONLY",
+    "environment": "AUTHORING_CONTAINER",
+    "events": 1000,
+    "elapsed_seconds": 0.448,
+    "events_per_second": 2231.4,
+    "p50_ms": 0.349,
+    "p95_ms": 0.5601,
+    "p99_ms": 0.9497,
+    "max_rss_kib": 13184,
+    "spool_file_count": 2000,
+    "spool_bytes": 1561271,
+    "postgresql_wal_bytes": "NOT_MEASURED",
+    "envoy_gateway_latency": "NOT_MEASURED"
+  },
+  "gates": {
+    "G01": "BLOCKED",
+    "G02": "BLOCKED",
+    "G03": "PASS_SOURCE_ONLY",
+    "G04": "PARTIAL_LOCAL_PASS",
+    "G05": "PARTIAL_LOCAL_PASS",
+    "G06": "PASS_LOCAL",
+    "G07": "PARTIAL_LOCAL_PASS",
+    "G08": "BLOCKED",
+    "G09": "BLOCKED",
+    "G10": "PARTIAL_LOCAL_PASS",
+    "G11": "PASS_PROVENANCE_LABELS_ONLY",
+    "G12": "PARTIAL_LOCAL_PASS",
+    "G13": "PARTIAL_LOCAL_PASS",
+    "G14": "BLOCKED",
+    "G15": "BLOCKED"
+  },
+  "hard_stops": [
+    "No independent organizational signing/production approver",
+    "No verified installed E1/E2/E3 release receipts, no active E2-owned log emitter",
+    "No authorization to modify existing PQP TypeScript or NGINX configuration",
+    "No authorized PostgreSQL role + staging DB available; SQL plans/WAL and atomicity unexecuted",
+    "No PQP-authorized correlate/EIF projection runtime contract",
+    "No target Linode resource, 100k/1M load, power failure or end-to-end tests",
+    "Signed DBA deployment approval required; key custody and deployed repository SHAs not verified",
+    "Retention/archive cleanup of acknowledged spool not approved"
+  ],
+  "impact": "No production GitHub, database, NGINX, CAX or Linode modifications performed"
+}

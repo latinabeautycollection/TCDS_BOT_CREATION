@@ -1,0 +1,41 @@
+{
+  "version": "1.1.0",
+  "status": "STAGING_CANDIDATE_PRODUCTION_NO_GO",
+  "date": "2026-10-12",
+  "tests": {
+    "command": "PYTHONPATH=. python -m unittest discover -s tests -p test_*.py -v",
+    "exitCode": 0,
+    "count": 38,
+    "passed": 38
+  },
+  "fixes": [
+    "Spool interprocess locking and quota reconciliation",
+    "Nonce concurrent race protection",
+    "Atomic no-overwrite spool transition",
+    "SQL 15-parameter binding and valid status",
+    "SQLSTATE 23505 concurrent conflict resolution"
+  ],
+  "gates": {
+    "G01": "BLOCKED",
+    "G02": "BLOCKED",
+    "G03": "PASS_SOURCE_ONLY",
+    "G04": "PARTIAL",
+    "G05": "PARTIAL",
+    "G06": "PARTIAL",
+    "G07": "PARTIAL",
+    "G08": "BLOCKED",
+    "G09": "BLOCKED",
+    "G10": "PARTIAL",
+    "G11": "PARTIAL",
+    "G12": "PARTIAL",
+    "G13": "PARTIAL",
+    "G14": "BLOCKED",
+    "G15": "BLOCKED"
+  },
+  "blocked": [
+    "No PostgreSQL executable/psycopg3 staging environment",
+    "No production Linode/Envoy E2 emitter",
+    "No signed organizational release",
+    "No approved DBA role and production acceptance"
+  ]
+}

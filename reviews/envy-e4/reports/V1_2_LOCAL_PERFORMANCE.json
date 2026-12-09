@@ -1,0 +1,15 @@
+{
+  "scope": "LOCAL_HMAC_VALIDATE_AND_FSYNC_SPOOL_ONLY",
+  "environment": "AUTHORING_CONTAINER",
+  "events": 1000,
+  "elapsed_seconds": 4.116,
+  "events_per_second": 243.0,
+  "p50_ms": 3.342,
+  "p95_ms": 8.648,
+  "p99_ms": 13.4346,
+  "max_rss_kib": 96016,
+  "spool_file_count": 2000,
+  "spool_bytes": 1561243,
+  "postgresql_wal_bytes": "NOT_MEASURED",
+  "envoy_gateway_latency": "NOT_MEASURED"
+}

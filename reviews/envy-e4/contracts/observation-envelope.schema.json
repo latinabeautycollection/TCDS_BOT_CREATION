@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "sensor_id",
+    "key_id",
+    "nonce",
+    "issued_at",
+    "event",
+    "hmac_sha256"
+  ],
+  "properties": {
+    "version": {
+      "const": "1"
+    },
+    "sensor_id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 128
+    },
+    "key_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "nonce": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{32}$"
+    },
+    "issued_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "event": {
+      "type": "object"
+    },
+    "hmac_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  }
+}

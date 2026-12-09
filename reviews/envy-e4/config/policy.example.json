@@ -1,0 +1,15 @@
+{
+  "schemaVersion":"1",
+  "socketPath":"/run/tcds/envy-e4.sock",
+  "registryPath":"/etc/tcds/envy-e4/producers.json",
+  "spoolRoot":"/var/lib/tcds/envy-e4",
+  "maxPayloadBytes":65536,
+  "maxSpoolBytes":268435456,
+  "maxSpoolFiles":10000,
+  "maxStaleSeconds":2592000,
+  "maxFutureSkewSeconds":300,
+  "maxEnvelopeSkewSeconds":120,
+  "databaseWrites":false,
+  "routingChanges":false,
+  "downstreamMode":"DBA_APPROVED_EXTERNAL_DISPATCH"
+}
